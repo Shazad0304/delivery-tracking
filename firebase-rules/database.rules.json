@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "riderLocations": {
+      "$riderId": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $riderId"
+      }
+    }
+  }
+}
